@@ -1,0 +1,24 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: cortune-app_web_1
+      APP_PORT: 8080
+      # Umbrel login stays on. iOS fetches the home-screen icon and manifest without your login cookie,
+      # so only those files are let through; otherwise you get a plain-letter icon.
+      PROXY_AUTH_WHITELIST: "/manifest.webmanifest,/static/icons/*"
+
+  web:
+    # Update the tag and digest together on each release (the digest is in the Build image run summary).
+    image: ghcr.io/danhaus93-ops/cortune:0.1.0@sha256:93a72a85e3ba4d83b34de5178bc158908a0ed1d1bce4b49e0b8d1db9a4de6f43
+    restart: on-failure
+    user: "1000:1000"
+    stop_grace_period: 20s
+    environment:
+      TZ: America/Chicago
+      CORTUNE_DATA_DIR: /data
+    volumes:
+      # data/ ships in this folder so umbrelOS creates it owned by uid 1000; without it Docker makes it
+      # root-owned and the app can't write its database, voices or tracks.
+      - ${APP_DATA_DIR}/data:/data

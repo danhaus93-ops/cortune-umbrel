@@ -1,0 +1,36 @@
+manifestVersion: 1
+id: cortune-app
+category: media
+name: Cortune
+version: "0.1.0"
+tagline: Goal tracks in your own cloned voice, over brainwave-entrainment beats
+icon: https://raw.githubusercontent.com/danhaus93-ops/cortune-umbrel/main/cortune-app/icon.png
+description: >-
+  Cortune turns a script for a goal into a finished audio track read in your own voice, over binaural
+  or isochronic beats and a soft background with a breath pacer. Your voice is cloned on this box from a
+  30-second recording with Kyutai's Pocket TTS; the recording and the voice model never leave it.
+
+
+  Record an Everyday and a Calm take, write or paste a six-part script (Settle, Scene, Steps,
+  Obstacle and plan, Affirmations, Close), and Cortune renders a 10, 20 or 30 minute track as one file
+  that plays with the screen locked. Sentences are cached, so a sound change re-renders in under a minute.
+
+
+  Needs a free Hugging Face token once, to download the voice model. Beat frequencies are design
+  choices; the evidence for any specific frequency is weak. Not for use while driving.
+developer: Cortune
+website: https://github.com/danhaus93-ops/cortune-umbrel
+submitter: Cortune
+submission: https://github.com/danhaus93-ops/cortune-umbrel
+repo: https://github.com/danhaus93-ops/cortune
+support: https://github.com/danhaus93-ops/cortune-umbrel/issues
+port: 3896
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+dependencies: []
+releaseNotes: >-
+  First release (phase 1): voice setup with Everyday and Calm takes, script in and track out with a
+  render queue that survives restarts, and the lock-screen player with resume, repeat, a stereo check and
+  an experimental pause-into-silence mode for iPhone.
