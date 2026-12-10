@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cortune-app
 category: media
 name: Cortune
-version: "0.1.0"
+version: "0.2.0"
 tagline: Goal tracks in your own cloned voice, over brainwave-entrainment beats
 icon: https://raw.githubusercontent.com/danhaus93-ops/cortune-umbrel/main/cortune-app/icon.png
 description: >-
@@ -18,6 +18,10 @@ description: >-
 
   Needs a free Hugging Face token once, to download the voice model. Beat frequencies are design
   choices; the evidence for any specific frequency is weak. Not for use while driving.
+
+
+  The optional Vault holds esoteric protocols, such as astral travel, remote viewing, a shamanic drum journey,
+  369 and sacred tones. It stays hidden until you open it, and nothing in it is promised to work.
 developer: Cortune
 website: https://github.com/danhaus93-ops/cortune-umbrel
 submitter: Cortune
@@ -31,6 +35,9 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  First release (phase 1): voice setup with Everyday and Calm takes, script in and track out with a
-  render queue that survives restarts, and the lock-screen player with resume, repeat, a stereo check and
-  an experimental pause-into-silence mode for iPhone.
+  A new look: a dusk background that follows the beat band, cover art drawn from each track's beat plan,
+  and a player orb that breathes with the pacer. The Vault: ten opt-in protocols (astral travel, remote
+  viewing, reality shifting, lucid dreaming, a shamanic drum journey, chaos magick, 369, sacred tones, love
+  and intimacy) behind an acknowledgment, each with fill-in fields and an editable script. New sound
+  options: a frame drum with the traditional callback, custom beat plans, a subliminal layer, base tones
+  from 100 to 1000 Hz, (x9) repeats and 15-minute tracks.
