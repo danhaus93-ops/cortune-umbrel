@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cortune-app
 category: media
 name: Cortune
-version: "0.2.1"
+version: "0.2.2"
 tagline: Goal tracks in your own cloned voice, over brainwave-entrainment beats
 icon: https://raw.githubusercontent.com/danhaus93-ops/cortune-umbrel/main/cortune-app/icon.png
 description: >-
@@ -35,7 +35,8 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  The home screen now shows the two-tone brain in place of the sphere, the header is the Cortune wordmark
-  alone, and the duplicate Settings button in the header is gone (Settings stays in the tab bar). Also in
-  0.2.x: the new look, and the Vault with ten opt-in protocols, a frame drum with the traditional callback,
-  custom beat plans, a subliminal layer, sacred-tone base frequencies, (x9) repeats and 15-minute tracks.
+  Settings opens from the sliders button at the top right of the library again, and the tab bar is down to
+  four tabs: Library, New, Voice and Vault. The home screen shows the two-tone brain and the Cortune
+  wordmark. Also in 0.2.x: the new look, and the Vault with ten opt-in protocols, a frame drum with the
+  traditional callback, custom beat plans, a subliminal layer, sacred-tone base frequencies, (x9) repeats
+  and 15-minute tracks.

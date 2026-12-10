@@ -11,7 +11,7 @@ services:
 
   web:
     # Update the tag and digest together on each release (the digest is in the Build image run summary).
-    image: ghcr.io/danhaus93-ops/cortune:0.2.1@sha256:674d1927b9a2da2e211033ce662bda9f1a6f134b0ccf3abd537cd7592d1a004b
+    image: ghcr.io/danhaus93-ops/cortune:0.2.2@sha256:2c39c2c3e56d5cdccf6f744262269ccc5f1b045314f21a5f173d13a853e5a2bd
     restart: on-failure
     user: "1000:1000"
     stop_grace_period: 20s
