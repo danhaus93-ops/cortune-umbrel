@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cortune-app
 category: media
 name: Cortune
-version: "0.2.0"
+version: "0.2.1"
 tagline: Goal tracks in your own cloned voice, over brainwave-entrainment beats
 icon: https://raw.githubusercontent.com/danhaus93-ops/cortune-umbrel/main/cortune-app/icon.png
 description: >-
@@ -35,9 +35,7 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  A new look: a dusk background that follows the beat band, cover art drawn from each track's beat plan,
-  and a player orb that breathes with the pacer. The Vault: ten opt-in protocols (astral travel, remote
-  viewing, reality shifting, lucid dreaming, a shamanic drum journey, chaos magick, 369, sacred tones, love
-  and intimacy) behind an acknowledgment, each with fill-in fields and an editable script. New sound
-  options: a frame drum with the traditional callback, custom beat plans, a subliminal layer, base tones
-  from 100 to 1000 Hz, (x9) repeats and 15-minute tracks.
+  The home screen now shows the two-tone brain in place of the sphere, the header is the Cortune wordmark
+  alone, and the duplicate Settings button in the header is gone (Settings stays in the tab bar). Also in
+  0.2.x: the new look, and the Vault with ten opt-in protocols, a frame drum with the traditional callback,
+  custom beat plans, a subliminal layer, sacred-tone base frequencies, (x9) repeats and 15-minute tracks.
