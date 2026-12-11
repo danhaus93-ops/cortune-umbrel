@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cortune-app
 category: media
 name: Cortune
-version: "0.3.1"
+version: "0.3.2"
 tagline: Goal tracks in your own cloned voice, over brainwave-entrainment beats
 icon: https://raw.githubusercontent.com/danhaus93-ops/cortune-umbrel/main/cortune-app/icon.png
 description: >-
@@ -35,9 +35,8 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Chaptered protocols: a Vault protocol can now be a sequence of chapters, each holding its own beat, ramping
-  between two rates or muting it, with lines that loop to fill its time. Protocol pages list every chapter, and
-  once you've made a protocol you can tap a chapter to play from there; the player has the same list. New
-  categories and protocols: The Band Tour, The Stair Climb, five Focus sessions, Primal Attraction for Men,
-  The Long Descent, The Power Nap, and four fictional wealth mentors. Beats now go up to 100 Hz, with white noise
-  and track lengths up to two hours.
+  Each kind is now its own track: Visualize, Calm, Sleep and Focus have their own example scripts and section
+  names (Sleep: Body scan, Drift, Let go; Focus: The goal, First step, Go; Calm: Safe place, Release, Reframe).
+  Switching kinds on an example swaps in that kind's example; your own scripts are never replaced. Also in 0.3.x:
+  chaptered Vault protocols with chapter jumps, the Band Tour, the Stair Climb, Focus sessions, Primal Attraction
+  for Men, Sleep protocols, four wealth mentors, beats to 100 Hz, white noise and tracks up to two hours.
