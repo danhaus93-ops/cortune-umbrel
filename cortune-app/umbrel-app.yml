@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cortune-app
 category: media
 name: Cortune
-version: "0.2.2"
+version: "0.3.1"
 tagline: Goal tracks in your own cloned voice, over brainwave-entrainment beats
 icon: https://raw.githubusercontent.com/danhaus93-ops/cortune-umbrel/main/cortune-app/icon.png
 description: >-
@@ -35,8 +35,9 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Settings opens from the sliders button at the top right of the library again, and the tab bar is down to
-  four tabs: Library, New, Voice and Vault. The home screen shows the two-tone brain and the Cortune
-  wordmark. Also in 0.2.x: the new look, and the Vault with ten opt-in protocols, a frame drum with the
-  traditional callback, custom beat plans, a subliminal layer, sacred-tone base frequencies, (x9) repeats
-  and 15-minute tracks.
+  Chaptered protocols: a Vault protocol can now be a sequence of chapters, each holding its own beat, ramping
+  between two rates or muting it, with lines that loop to fill its time. Protocol pages list every chapter, and
+  once you've made a protocol you can tap a chapter to play from there; the player has the same list. New
+  categories and protocols: The Band Tour, The Stair Climb, five Focus sessions, Primal Attraction for Men,
+  The Long Descent, The Power Nap, and four fictional wealth mentors. Beats now go up to 100 Hz, with white noise
+  and track lengths up to two hours.
