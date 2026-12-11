@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cortune-app
 category: media
 name: Cortune
-version: "0.3.2"
+version: "0.4.0"
 tagline: Goal tracks in your own cloned voice, over brainwave-entrainment beats
 icon: https://raw.githubusercontent.com/danhaus93-ops/cortune-umbrel/main/cortune-app/icon.png
 description: >-
@@ -11,9 +11,10 @@ description: >-
   30-second recording with Kyutai's Pocket TTS; the recording and the voice model never leave it.
 
 
-  Record an Everyday and a Calm take, write or paste a six-part script (Settle, Scene, Steps,
-  Obstacle and plan, Affirmations, Close), and Cortune renders a 10, 20 or 30 minute track as one file
-  that plays with the screen locked. Sentences are cached, so a sound change re-renders in under a minute.
+  Record an Everyday and a Calm take, answer five questions about a goal (or write your own six-part script),
+  and Cortune renders a track as one file that plays with the screen locked. An optional 66-day program and a
+  Lab for blind tests help you see what actually works for you. Sentences are cached, so a sound change
+  re-renders in under a minute.
 
 
   Needs a free Hugging Face token once, to download the voice model. Beat frequencies are design
@@ -35,8 +36,9 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: >-
-  Each kind is now its own track: Visualize, Calm, Sleep and Focus have their own example scripts and section
-  names (Sleep: Body scan, Drift, Let go; Focus: The goal, First step, Go; Calm: Safe place, Release, Reframe).
-  Switching kinds on an example swaps in that kind's example; your own scripts are never replaced. Also in 0.3.x:
-  chaptered Vault protocols with chapter jumps, the Band Tour, the Stair Climb, Focus sessions, Primal Attraction
-  for Men, Sleep protocols, four wealth mentors, beats to 100 Hz, white noise and tracks up to two hours.
+  Make It Real: the New tab opens on a five-question goal interview that writes a ten-minute track built on what
+  turns goals into results (a clear aim, rehearsing the path, an if-then plan, belief, noticing openings), with an
+  optional 66-day program: day dots on the home screen and a ten-second daily check-in. A new Lab tab runs blind
+  tests (the same track with or without its beats or background, revealed after the last session), before-and-after
+  ratings, a dream journal and a Sealed Target log scored against chance. On headphones, beats above 30 Hz now play
+  as pulses. Every Vault protocol has an evidence badge, and there are three new dream protocols.
